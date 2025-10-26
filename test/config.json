@@ -1,0 +1,12 @@
+{
+  "smtp": {
+    "host": "mail.gandi.net",
+    "port": 465,
+    "secure": true,
+    "username": "support@miketerry.org",
+    "password": "Thdfgandi,2674"
+  },
+  "postmark": {
+    "api_key": "67d2044f-4927-47e0-8639-2859a1f97b97"
+  }
+}

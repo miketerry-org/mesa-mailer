@@ -1,0 +1,22 @@
+{
+  "type": "module",
+  "name": "mesa-mailer",
+  "version": "0.1.0",
+  "description": "A high-level wrapper around Nodemailer with built-in Handlebars templating for sending rich HTML and plain-text emails effortlessly.",
+  "main": "index.js",
+  "keywords": [
+    "email",
+    "mailer",
+    "nodemailer",
+    "handlebars",
+    "smtp",
+    "template",
+    "html",
+    "mesa"
+  ],
+  "author": "Your Name <you@example.com>",
+  "license": "MIT",
+  "dependencies": {
+    "milwaukee-foundation": "^0.1.3"
+  }
+}
